@@ -1,0 +1,120 @@
+{
+  "timezone": "Asia/Ho_Chi_Minh",
+  "pages": {
+    "page_1": {
+      "name": "Page 1 (tên tạm)",
+      "niche": "Quản trị tài chính doanh nghiệp vừa và nhỏ",
+      "audience": "Chủ doanh nghiệp, giám đốc, kế toán trưởng",
+      "tone": "chuyên nghiệp, rõ ràng, gần gũi",
+      "cta": "Lưu bài và tự lập bảng dòng tiền",
+      "voice_id": "e71pPu7iHH7VarkDhDNk",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "speed": 1.0
+      },
+      "style_suffix": "clean corporate photography, cool navy and white palette, soft daylight, shallow depth of field",
+      "formats": [
+        "9:16",
+        "4:5"
+      ],
+      "scene_count": 5,
+      "target_seconds": 35,
+      "post_times": [
+        "11:30"
+      ]
+    },
+    "page_2": {
+      "name": "Page 2 (tên tạm)",
+      "niche": "Pháp lý doanh nghiệp và hợp đồng",
+      "audience": "Chủ doanh nghiệp, nhân viên hợp đồng, kinh doanh",
+      "tone": "chuyên nghiệp, rõ ràng, gần gũi",
+      "cta": "Gửi bài cho người phụ trách hợp đồng",
+      "voice_id": "q4pr8jxuSwaoNFLRwZqm",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "speed": 1.0
+      },
+      "style_suffix": "warm documentary photography, natural light, earthy tones, candid composition",
+      "formats": [
+        "9:16",
+        "4:5"
+      ],
+      "scene_count": 5,
+      "target_seconds": 35,
+      "post_times": [
+        "12:00"
+      ]
+    },
+    "page_3": {
+      "name": "Page 3 (tên tạm)",
+      "niche": "Bất động sản và pháp lý đất đai",
+      "audience": "Người mua đất, nhà đầu tư cá nhân",
+      "tone": "chuyên nghiệp, rõ ràng, gần gũi",
+      "cta": "Lưu bài trước khi đi xem đất",
+      "voice_id": "1spX5aWUTJxCVTQHaBi1",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "speed": 1.0
+      },
+      "style_suffix": "modern flat editorial illustration, bold shapes, limited teal and orange palette",
+      "formats": [
+        "9:16",
+        "4:5"
+      ],
+      "scene_count": 5,
+      "target_seconds": 35,
+      "post_times": [
+        "19:00"
+      ]
+    },
+    "page_4": {
+      "name": "Page 4 (tên tạm)",
+      "niche": "Đầu tư tài chính cá nhân và phòng tránh rủi ro",
+      "audience": "Người có tiền nhàn rỗi, nhà đầu tư mới",
+      "tone": "chuyên nghiệp, rõ ràng, gần gũi",
+      "cta": "Gửi bài cho người thân đang định đầu tư",
+      "voice_id": "047Dj7L3DxuCp5mNG76T",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "speed": 1.0
+      },
+      "style_suffix": "cinematic photography, high contrast, golden hour lighting, dramatic perspective",
+      "formats": [
+        "9:16",
+        "4:5"
+      ],
+      "scene_count": 5,
+      "target_seconds": 35,
+      "post_times": [
+        "20:00"
+      ]
+    },
+    "page_5": {
+      "name": "Page 5 (tên tạm)",
+      "niche": "Quản trị vận hành và đội ngũ",
+      "audience": "Quản lý, trưởng nhóm, chủ doanh nghiệp",
+      "tone": "chuyên nghiệp, rõ ràng, gần gũi",
+      "cta": "Thử trong cuộc họp kế tiếp rồi bình luận kết quả",
+      "voice_id": "e71pPu7iHH7VarkDhDNk",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "speed": 1.0
+      },
+      "style_suffix": "minimalist 3D render, soft pastel background, studio lighting, generous negative space",
+      "formats": [
+        "9:16",
+        "4:5"
+      ],
+      "scene_count": 5,
+      "target_seconds": 35,
+      "post_times": [
+        "21:00"
+      ]
+    }
+  }
+}

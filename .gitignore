@@ -1,0 +1,9 @@
+config/.env
+.env
+output/*
+!output/.gitkeep
+giao/
+*.zip
+*.tar.gz
+__pycache__/
+.venv/
