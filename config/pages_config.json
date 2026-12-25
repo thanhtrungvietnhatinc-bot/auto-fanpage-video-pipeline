@@ -59,7 +59,7 @@
         "similarity_boost": 0.75,
         "speed": 1.0
       },
-      "style_suffix": "modern flat editorial illustration, bold shapes, limited teal and orange palette",
+      "style_suffix": "photorealistic documentary photography of real-looking Vietnamese people, 35mm lens, natural skin texture, soft daylight, subtle teal and orange tones",
       "formats": [
         "9:16",
         "4:5"
@@ -105,7 +105,7 @@
         "similarity_boost": 0.75,
         "speed": 1.0
       },
-      "style_suffix": "minimalist 3D render, soft pastel background, studio lighting, generous negative space",
+      "style_suffix": "photorealistic corporate photography of real-looking Vietnamese people in a bright modern office, 35mm lens, natural skin texture, soft light, light pastel tones",
       "formats": [
         "9:16",
         "4:5"
