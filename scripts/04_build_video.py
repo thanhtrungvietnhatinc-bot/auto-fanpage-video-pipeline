@@ -190,11 +190,12 @@ def build(ratio, images, timing, title, accent, duration, bgm, out):
         ease = f"(1-cos(PI*on/{frames}))/2"
         base, travel = (1.20, 0.06) if tight else (1.0, 0.08)
         zoom = f"{base}+{travel}*{ease}" if n % 2 == 0 else f"{base + travel}-{travel}*{ease}"
+        # Bản 4:5 cắt lệch lên trên vì ảnh chừa trống phần dưới, tránh mất đầu nhân vật.
         # Phóng 2x trước zoompan để chuyển động không bị giật. Khung hẹp lấy cao hơn giữa ảnh để giữ khuôn mặt.
         rise = "0.42" if tight else "0.5"
         graph.append(
             f"[{n}:v]scale={width * 2}:{height * 2}:force_original_aspect_ratio=increase:flags=lanczos,"
-            f"crop={width * 2}:{height * 2},setsar=1,"
+            f"crop={width * 2}:{height * 2}:(iw-ow)/2:(ih-oh)*0.28,setsar=1,"
             f"zoompan=z='{zoom}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)*{rise}':d={frames}:s={width}x{height}:fps={FPS},"
             f"unsharp=5:5:0.5,format=yuv420p,settb=1/{FPS}[v{n}]")
     n = len(shots)
