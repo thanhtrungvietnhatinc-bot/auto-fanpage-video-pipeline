@@ -24,15 +24,21 @@ def stamp(seconds):
 
 
 def subtitles(words, size):
-    """Mỗi cụm tối đa 5 từ, ngắt theo cảnh và dấu câu."""
-    groups, current = [], []
+    """Ngắt theo cảnh và dấu câu, rồi chia đều thành cụm tối đa 5 từ để không rơi chữ lẻ."""
+    phrases = []
     for w in words:
-        if current and (len(current) == 5 or w["scene"] != current[-1]["scene"]
-                        or current[-1]["text"][-1] in ".,!?;:"):
-            groups.append(current)
-            current = []
-        current.append(w)
-    groups.append(current)
+        if not phrases or w["scene"] != phrases[-1][-1]["scene"] or phrases[-1][-1]["text"][-1] in ".,!?;:":
+            phrases.append([])
+        phrases[-1].append(w)
+    groups = []
+    for phrase in phrases:
+        count = -(-len(phrase) // 5)
+        size_, extra = divmod(len(phrase), count)
+        pos = 0
+        for i in range(count):
+            step = size_ + (i < extra)
+            groups.append(phrase[pos:pos + step])
+            pos += step
     width, height = size
     head = (
         f"[Script Info]\nScriptType: v4.00+\nPlayResX: {width}\nPlayResY: {height}\nWrapStyle: 0\n\n"

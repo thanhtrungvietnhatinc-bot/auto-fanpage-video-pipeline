@@ -30,7 +30,7 @@ def main():
     page, out = context(args)
     brief = read_json(out / "brief.json")
     model = env("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image")
-    client = genai.Client(api_key=env("GEMINI_API_KEY"))
+    client = None
 
     # Manifest ghi prompt của từng ảnh: chạy lại chỉ sinh ảnh còn thiếu hoặc đã đổi prompt.
     folder = out / "images"
@@ -43,10 +43,16 @@ def main():
             prompt = (f"{scene['image_prompt']}. Style: {page['style_suffix']}. "
                       "No text, no letters, no logos, no watermark.")
             old = manifest.get(key)
-            if (old and not args.force and old["prompt"] == prompt and old["model"] == model
+            # Ảnh nhận qua import_assets.py: giữ nguyên chừng nào image_prompt chưa đổi.
+            if (old and old.get("imported") and not args.force and old["prompt"] == scene["image_prompt"]
+                    and (folder / old["file"]).exists()):
+                print(f"Bỏ qua {key} (ảnh nhận từ ngoài)")
+                continue
+            if (old and not args.force and old["prompt"] == prompt and old.get("model") == model
                     and (folder / old["file"]).exists()):
                 print(f"Bỏ qua {key} (đã có)")
                 continue
+            client = client or genai.Client(api_key=env("GEMINI_API_KEY"))
             data, mime = generate(client, model, prompt, ratio)
             name = f"{key}.{'jpg' if mime == 'image/jpeg' else mime.split('/')[-1]}"
             (folder / name).write_bytes(data)

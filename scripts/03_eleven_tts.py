@@ -22,7 +22,10 @@ def main():
     source = {"text": text, "voice_id": page["voice_id"], "voice_settings": page["voice_settings"],
               "model": env("ELEVENLABS_MODEL", "eleven_flash_v2_5")}
     mp3, timing_path = out / "voiceover.mp3", out / "timing.json"
-    if mp3.exists() and timing_path.exists() and not args.force and read_json(timing_path)["source"] == source:
+    old = read_json(timing_path)["source"] if mp3.exists() and timing_path.exists() else None
+    # Giọng nhận qua import_assets.py chỉ cần khớp lời đọc và voice_id.
+    imported = {"text": text, "voice_id": page["voice_id"], "imported": True}
+    if not args.force and old in (source, imported):
         print("Bỏ qua: voiceover.mp3 đã khớp với brief hiện tại")
         return
 

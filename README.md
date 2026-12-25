@@ -28,6 +28,8 @@ Mỗi Page một video mỗi ngày; `--force` ghi đè video cùng ngày.
 ## Chạy trong phiên Claude Code trên cloud
 
 - Script 02 và 03 gọi thẳng API nên cần khóa Gemini và ElevenLabs. Đợt chạy đầu chưa dùng được
-  hai khóa này; ảnh và giọng được tạo qua connector ElevenLabs trong phiên Claude, rồi ghép bằng script 04.
+  hai khóa này; ảnh và giọng được tạo qua connector ElevenLabs trong phiên Claude.
+- Không có khóa: tạo ảnh và giọng qua connector, đưa vào bằng `scripts/import_assets.py` (xem đầu file),
+  rồi chạy `run_pipeline.py --resume`. Bước 2 và 3 tự bỏ qua phần đã nhận, không gọi API.
 - Không dùng khóa Claude: Claude trong phiên tự viết `brief.json`, rồi kiểm tra bằng
   `python scripts/01_claude_brief.py --page page_1 --check`. Sau đó chạy `run_pipeline.py --resume`.
