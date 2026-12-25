@@ -2,7 +2,7 @@
   "timezone": "Asia/Ho_Chi_Minh",
   "pages": {
     "page_1": {
-      "name": "Page 1 (tên tạm)",
+      "name": "Sổ Tay Dòng Tiền",
       "niche": "Quản trị tài chính doanh nghiệp vừa và nhỏ",
       "audience": "Chủ doanh nghiệp, giám đốc, kế toán trưởng",
       "tone": "chuyên nghiệp, rõ ràng, gần gũi",
@@ -25,7 +25,7 @@
       ]
     },
     "page_2": {
-      "name": "Page 2 (tên tạm)",
+      "name": "Sổ Tay Hợp Đồng",
       "niche": "Pháp lý doanh nghiệp và hợp đồng",
       "audience": "Chủ doanh nghiệp, nhân viên hợp đồng, kinh doanh",
       "tone": "chuyên nghiệp, rõ ràng, gần gũi",
@@ -48,7 +48,7 @@
       ]
     },
     "page_3": {
-      "name": "Page 3 (tên tạm)",
+      "name": "Sổ Tay Mua Đất",
       "niche": "Bất động sản và pháp lý đất đai",
       "audience": "Người mua đất, nhà đầu tư cá nhân",
       "tone": "chuyên nghiệp, rõ ràng, gần gũi",
@@ -71,7 +71,7 @@
       ]
     },
     "page_4": {
-      "name": "Page 4 (tên tạm)",
+      "name": "Sổ Tay Đầu Tư",
       "niche": "Đầu tư tài chính cá nhân và phòng tránh rủi ro",
       "audience": "Người có tiền nhàn rỗi, nhà đầu tư mới",
       "tone": "chuyên nghiệp, rõ ràng, gần gũi",
@@ -94,7 +94,7 @@
       ]
     },
     "page_5": {
-      "name": "Page 5 (tên tạm)",
+      "name": "Sổ Tay Quản Lý",
       "niche": "Quản trị vận hành và đội ngũ",
       "audience": "Quản lý, trưởng nhóm, chủ doanh nghiệp",
       "tone": "chuyên nghiệp, rõ ràng, gần gũi",
