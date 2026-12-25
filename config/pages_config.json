@@ -22,7 +22,8 @@
       "target_seconds": 35,
       "post_times": [
         "11:30"
-      ]
+      ],
+      "accent": "#FFC845"
     },
     "page_2": {
       "name": "Sổ Tay Hợp Đồng",
@@ -45,7 +46,8 @@
       "target_seconds": 35,
       "post_times": [
         "12:00"
-      ]
+      ],
+      "accent": "#FFB15C"
     },
     "page_3": {
       "name": "Sổ Tay Mua Đất",
@@ -68,7 +70,8 @@
       "target_seconds": 35,
       "post_times": [
         "19:00"
-      ]
+      ],
+      "accent": "#5FE0D0"
     },
     "page_4": {
       "name": "Sổ Tay Đầu Tư",
@@ -91,7 +94,8 @@
       "target_seconds": 35,
       "post_times": [
         "20:00"
-      ]
+      ],
+      "accent": "#FFD166"
     },
     "page_5": {
       "name": "Sổ Tay Quản Lý",
@@ -114,7 +118,8 @@
       "target_seconds": 35,
       "post_times": [
         "21:00"
-      ]
+      ],
+      "accent": "#FFE14D"
     }
   }
 }

@@ -9,7 +9,7 @@ Cần Python 3.10+ và FFmpeg.
     pip install -r requirements.txt
 
 1. Điền 3 khóa vào `config/.env` (mẫu: `.env.example`).
-2. Trong `config/pages_config.json`, điền `name`, `niche`, `audience`, `cta`, `voice_id` cho từng Page.
+2. Trong `config/pages_config.json`, điền `name`, `niche`, `audience`, `cta`, `voice_id` cho từng Page. `accent` là màu nhấn (dạng `#RRGGBB`) cho từ đang đọc, tiêu đề và số bước.
 3. Chép nhạc có giấy phép vào `assets/bgm/<page>/`. Không có nhạc thì video chỉ có giọng đọc.
 
 ## Chạy

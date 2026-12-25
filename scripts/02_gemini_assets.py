@@ -41,7 +41,7 @@ def main():
         for i, scene in enumerate(brief["scenes"], 1):
             key = f"{slug(ratio)}_{i:02d}"
             prompt = (f"{scene['image_prompt']}. Style: {page['style_suffix']}. "
-                      "No text, no letters, no logos, no watermark.")
+                      "No text, no letters, no logos, no brand marks on clothes or devices, no readable screens, no watermark.")
             old = manifest.get(key)
             # Ảnh nhận qua import_assets.py: giữ nguyên chừng nào image_prompt chưa đổi.
             if (old and old.get("imported") and not args.force and old["prompt"] == scene["image_prompt"]
